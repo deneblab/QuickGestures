@@ -11,8 +11,8 @@
     "dev": "npm run clean && npm run watch"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.6",
-    "@types/node": "^24.19.2",
+    "@types/chrome": "^0.3.8",
+    "@types/node": "^24.19.4",
     "esbuild": "^0.28.2",
     "typescript": "^7.0.2"
   },
